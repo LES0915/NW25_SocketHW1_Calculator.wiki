@@ -42,13 +42,13 @@
 
   오류 유형	    메시지	                 설명
 
-잘못된 인수 개수	ERROR ARG_COUNT	         "a + b" 형식이 아님
+잘못된 인수 개수	| ERROR ARG_COUNT	         "a + b" 형식이 아님
 
-숫자 변환 실패	ERROR INVALID_NUMBER	 숫자가 아닌 값 입력
+숫자 변환 실패	| ERROR INVALID_NUMBER	           숫자가 아닌 값 입력
 
-0으로 나누기	ERROR DIV_BY_ZERO	 b가 0일 때 / 연산
+0으로 나누기	| ERROR DIV_BY_ZERO	         b가 0일 때 / 연산
 
-잘못된 연산자	ERROR UNKNOWN_OPERATOR	 + - * / 외 연산자
+잘못된 연산자	| ERROR UNKNOWN_OPERATOR	 + - * / 외 연산자
 
 
 
