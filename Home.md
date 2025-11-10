@@ -5,7 +5,8 @@
 
 
 ## 클라이언트 요구 조건
-•	서버 정보(IP 주소, 포트 번호)는 클라이언트 측의 설정 텍스트 파일(예: server_info.dat)에 저장, 이 파일에서 서버 IP와 포트번호 읽어 옴
+•	서버 정보(IP 주소, 포트 번호)는 클라이언트 측의 설정 텍스트 파일(예: server_info.dat)에 저장
+•	server_info.dat 파일에서 서버 IP와 포트번호 읽어 옴
 
 • 설정 파일이 존재하지 않을 경우, 기본값(예: localhost, port 1234)을 지정하여 처리
 
@@ -40,15 +41,15 @@
 •	오류 시 전송되는 메시지 : 
 
 
-  오류 유형	    메시지	                 설명
+  오류 유형            메시지                      설명
 
-잘못된 인수 개수	| ERROR ARG_COUNT	         "a + b" 형식이 아님
+잘못된 인수 개수 | ERROR ARG_COUNT        -> "a + b" 형식이 아님
 
-숫자 변환 실패	| ERROR INVALID_NUMBER	           숫자가 아닌 값 입력
+숫자 변환 실패   | ERROR INVALID_NUMBER   -> 숫자가 아닌 값 입력
 
-0으로 나누기	| ERROR DIV_BY_ZERO	         b가 0일 때 / 연산
+0으로 나누기     | ERROR DIV_BY_ZERO      ->  b가 0일 때 / 연산
 
-잘못된 연산자	| ERROR UNKNOWN_OPERATOR	 + - * / 외 연산자
+잘못된 연산자    | ERROR UNKNOWN_OPERATOR -> + - * / 외 연산자
 
 
 
